@@ -1,6 +1,6 @@
 # Anglais pratique A2–B1
 
-Parcours d'apprentissage autonome en 29 fiches originales, pour réviser la grammaire et le vocabulaire avant une immersion anglophone. Chaque fiche comporte une règle, des exemples bilingues, des exercices corrigés et une activité à pratiquer.
+Parcours d'apprentissage autonome en 29 fiches et 24 dialogues originaux, pour réviser la grammaire et le vocabulaire avant une immersion anglophone. Chaque fiche comporte une règle, des exemples bilingues, des exercices corrigés et une activité à pratiquer.
 
 ## Comment travailler
 
@@ -40,6 +40,35 @@ Parcours d'apprentissage autonome en 29 fiches originales, pour réviser la gram
 27. [Que dire quand on ne comprend pas ?](anglais/27-understanding-clarification.md)
 28. [Présenter un projet en anglais](anglais/28-business-projects.md)
 29. [Révision générale A2–B1](anglais/29-mixed-review.md)
+
+## Dialogues et mises en situation
+
+À l'aide de ces conversations, entraîne-toi à comprendre les informations essentielles et à improviser en anglais. Chaque situation comporte du vocabulaire bilingue, des questions et un corrigé.
+
+1. [Arriver dans une gare](anglais/dialogues/01-arrivee-gare.md)
+2. [Une correspondance manquée](anglais/dialogues/02-changer-train.md)
+3. [Enregistrer son arrivée au logement](anglais/dialogues/03-arriver-logement.md)
+4. [Faire ses courses](anglais/dialogues/04-faire-courses.md)
+5. [Commander dans un café](anglais/dialogues/05-commander-cafe.md)
+6. [Au restaurant](anglais/dialogues/06-restaurant.md)
+7. [Payer et comprendre le reçu](anglais/dialogues/07-payer-carte.md)
+8. [Rapporter un article en magasin](anglais/dialogues/08-echanger-produit.md)
+9. [Utiliser une buanderie partagée](anglais/dialogues/09-buanderie.md)
+10. [Emprunter un livre](anglais/dialogues/10-bibliotheque.md)
+11. [Prendre rendez-vous par téléphone](anglais/dialogues/11-reservation-telephone.md)
+12. [Organiser une sortie au cinéma](anglais/dialogues/12-sortie-cinema.md)
+13. [Demander un renseignement à la pharmacie](anglais/dialogues/13-pharmacie-vocabulaire.md)
+14. [Trouver une salle de cours](anglais/dialogues/14-trouver-salle.md)
+15. [Participer à un travail de groupe](anglais/dialogues/15-projet-groupe.md)
+16. [Introduire une présentation orale](anglais/dialogues/16-presentation.md)
+17. [Demander un retour sur son travail](anglais/dialogues/17-demander-retour.md)
+18. [Signaler un objet perdu](anglais/dialogues/18-objet-perdu.md)
+19. [Faire connaissance avec un nouvel étudiant](anglais/dialogues/19-faire-connaissance.md)
+20. [Préparer une sortie le week-end](anglais/dialogues/20-weekend.md)
+21. [Parler de la météo](anglais/dialogues/21-meteo.md)
+22. [Prendre le bus](anglais/dialogues/22-bus.md)
+23. [Louer un vélo](anglais/dialogues/23-location-velo.md)
+24. [Se présenter lors d'un entretien](anglais/dialogues/24-entretien-stage.md)
 
 ## Note de provenance
 
